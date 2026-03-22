@@ -1,0 +1,20 @@
+{
+  "css.validate": false,
+  "scss.validate": false,
+  "less.validate": false,
+  "css.lint.vendorPrefix": "ignore",
+  "css.lint.compatibleVendorPrefixes": "ignore",
+  "css.customData": [".vscode/tailwind.css-data.json"],
+  "stylelint.validate": ["css", "scss", "less"],
+  "stylelint.enable": false,
+  "sonarlint.rules": {
+    "Web:S5613": { "level": "off" },
+    "Web:S6749": { "level": "off" },
+    "typescript:S6850": { "level": "off" },
+    "typescript:S6571": { "level": "off" }
+  },
+  "sonarlint.disableTelemetry": true,
+  "[css]": {
+    "editor.defaultFormatter": null
+  }
+}

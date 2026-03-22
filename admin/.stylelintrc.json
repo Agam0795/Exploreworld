@@ -1,0 +1,12 @@
+{
+  "rules": {
+    "no-invalid-double-slash-comments": null,
+    "no-empty-source": null
+  },
+  "ignoreFiles": [
+    "**/*.tsx",
+    "**/*.ts",
+    "**/*.jsx",
+    "**/*.js"
+  ]
+}
